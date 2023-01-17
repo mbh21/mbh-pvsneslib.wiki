@@ -6,7 +6,7 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 
 - [I want to contribute to this project](#i-want-to-contribute-to-this-project)
 - [I want to ask something](#i-want-to-ask-something)
-- [I found a bug. What can i do ?](#i_found_a_bug-what-can-i-do-)
+- [I found a bug. What can i do ?](#i-found-a-bug-what-can-i-do-)
 - [Can we create Hirom games with the lib ?](#can-we-create-hirom-games-with-the-lib-)
 - [Where comes from PVSnesLib name ?](#where-comes-from-pvsneslib-name-)
 - [I would like to share my project with PVSneslib community](#i-would-like-to-share-my-project-with-pvsneslib-community)
