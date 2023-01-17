@@ -4,14 +4,14 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 
 **[Miscellaneous](#miscellaneous)**
 
-- [I want to contribute to this project](#MiscSection_1)
-- [I want to ask something](#i_want_to_ask_something)
-- [I found a bug. What can i do ?](#i_found_a_bug)
-- [Can we create Hirom games with the lib ?](#MiscSection_4)
-- [Where comes from PVSnesLib name ?](#MiscSection_5)
-- [I would like to share my project with PVSneslib community](#MiscSection_6)
-- [Is it possible to use Docker ?](#MiscSection_7)
-- [How to update WLA submodule to the latest commit ?](#MiscSection_8)
+- [I want to contribute to this project](#i-want-to-contribute-to-this-project)
+- [I want to ask something](#i-want-to-ask-something)
+- [I found a bug. What can i do ?](#i_found_a_bug-what-can-i-do-)
+- [Can we create Hirom games with the lib ?](#can-we-create-hirom-games-with-the-lib-)
+- [Where comes from PVSnesLib name ?](#where-comes-from-pvsneslib-name-)
+- [I would like to share my project with PVSneslib community](#i-would-like-to-share-my-project-with-pvsneslib-community)
+- [Is it possible to use Docker ?](#is-it-possible-to-use-docker-)
+- [How to update WLA submodule to the latest commit ?](#how-to-update-wla-submodule-to-the-latest-commit-)
 
 **[About the lib](#AboutPVsneslib)**
 
