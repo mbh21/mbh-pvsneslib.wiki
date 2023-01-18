@@ -13,15 +13,15 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 - [Is it possible to use Docker ?](#is-it-possible-to-use-docker-)
 - [How to update WLA submodule to the latest commit ?](#how-to-update-wla-submodule-to-the-latest-commit-)
 
-**[About the lib](#AboutPVsneslib)**
+**[About the lib](#about-the-lib)**
 
-- [Is it possible to rotate a picture ?](#AboutPVsneslib_1)
-- [What is the function to clear text ?](#AboutPVsneslib_2)
-- [How can i display special characters in text ?](#AboutPVsneslib_3)
-- [How to create random number ?](#AboutPVsneslib_4)
-- [What is the goal of each tool ?](#AboutPVsneslib_5)
-- [What are .it files ?](#AboutPVsneslib_6)
-- [How to convert .mid to .it ?](#AboutPVsneslib_7)
+- [Is it possible to rotate a picture ?](#is-it-possible-to-rotate-a-picture-)
+- [What is the function to clear text ?](#what-is-the-function-to-clear-text-)
+- [How can i display special characters in text ?](#how-can-i-display-special-characters-in-text-)
+- [How to create random number ?](#how-to-create-random-number-)
+- [What is the goal of each tool ?](#what-is-the-goal-of-each-tool-)
+- [What are .it files ?](#what-are-it-files-)
+- [How to convert .mid to .it ?](#how-to-convert-mid-to-it-)
 
 **[Common errors](#CommonErrorsSection)**
 
@@ -45,47 +45,47 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 - [Backgrounds begin at x = 0 and y = 1](#MapsSection_2)
 ---
 
-## <a name="MiscSection"/>Miscellaneous
+## Miscellaneous
 
-### <a name="MiscSection_1"/>I want to contribute to this project
+### I want to contribute to this project
 
 PVSneslib main developer and community will be happy! You can create a fork of this project and submit your code by pullrequest.
 If you want to create or update wiki pages, you can do it directly. Wiki pages are more pleasant with pictures and illustration but github requires to give a link. To avoid to lost pictures in a future if it is store anywhere on internet, you can use [this page](https://github.com/alekmaul/pvsneslib/issues/26) especially did for it. To upload your image, just add a comment, copy/paste it in the page and copy hyperlink created.
 
-### <a name="MiscSection_2"/>I want to ask something
+### I want to ask something
 
 There is no more official forum for PVSneslib. The best thing to do is to ask on [Snesdev](https://forums.nesdev.com/viewforum.php?f=12) forum.
 
-### <a name="MiscSection_3"/>I found a bug. What can i do ?
+### I found a bug. What can i do ?
 
 Please create a minimal code to reproduce it then create an [issue](https://github.com/alekmaul/pvsneslib/issues) on github explaining the bug.
 
-### <a name="MiscSection_4"/>Can we create Hirom games with the lib ?
+### Can we create Hirom games with the lib ?
 
 No, PVSneslib currenty manage Lorom games only but maybe it will implemented in future !
 
-### <a name="MiscSection_5"/>Where comes from PVSnesLib name ?
+### Where comes from PVSnesLib name ?
 
 The library could not be named LibSnes because an other project with same name was already existing. 
 The "PV" letters comes from **P**ortablde**V**, the name of Alekmaul's [website](https://www.portabledev.com).
 
-### <a name="MiscSection_6"/>I would like to share my project with PVSneslib community
+### I would like to share my project with PVSneslib community
 
 It is a very good idea and the community will be probably happy to study it. But we cannot add your code with others examples in PVsneslib because we need to keep it up to date for each improvement of PVSneslib.
 
 In this case, we recommend you to upload it on your github page and create a wiki page here to present it.
 
-### <a name="MiscSection_7"/>Is it possible to use Docker ?
+### Is it possible to use Docker ?
 
 Yes, some people worked on it and created a docker image that you can find [here](https://github.com/Crazy-Piri/pvsneslib-docker)
 
-### <a name="MiscSection_8"/>How to update WLA submodule to the latest commit ?
+### How to update WLA submodule to the latest commit ?
 
 You just need to execute `git submodule update --remote --merge` but please keep in mind that upgrading WLA has often impact on PVSneslib and require to be fully tested.
 
 ---
 
-## <a name="AboutPVsneslib"/>About the lib
+## About the lib
 
 ### <a name="AboutPVsneslib_1"/>Is it possible to rotate a picture ?
 
