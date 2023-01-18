@@ -36,13 +36,13 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 - [Font system doesn't work with some background mode](#how-to-build-tcc-816-provided-with-pvsneslib-sources-)
 - [How to build tcc 816 provided with PVSneslib sources ?](#how-to-build-tcc-816-provided-with-pvsneslib-sources-)
 - [I get the error "echo: command not found"](#i-get-the-error-echo-command-not-found)
-- [On Linux i get : "fatal error: bits/libc-header-start.h"](#on-linux-i-get-fatal-error-bitslibc-header-starth)
+- [On Linux i get : "fatal error: bits/libc-header-start.h"](#on-linux-i-get--fatal-error-bitslibc-header-starth)
 - [Using malloc with PVSneslib](#using-malloc-with-pvsneslib)
 
 **[Maps](#maps)**
 
 - [How to create maps with 16x16 tiles ?](#how-to-create-maps-with-16x16-tiles-)
-- [Backgrounds begin at x = 0 and y = 1](#backgrounds-begin-at-x-0-and-y-1)
+- [Backgrounds begin at x = 0 and y = 1](#backgrounds-begin-at-x--0-and-y--1)
 ---
 
 ## Miscellaneous
