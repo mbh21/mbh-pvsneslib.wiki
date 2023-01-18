@@ -50,7 +50,10 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 ### I want to contribute to this project
 
 PVSneslib's main developer and community will be happy! You can create a fork of this project and submit your code by pull request.
-<span style="color:blue">If you want to create or update wiki pages, you can do it directly.</span> Wiki pages are more pleasant with pictures and illustration but github requires to give a link. To avoid to lost pictures in a future if it is store anywhere on internet, you can use [this page](https://github.com/alekmaul/pvsneslib/issues/26) especially did for it. To upload your image, just add a comment, copy/paste it in the page and copy hyperlink created.
+```diff
+- If you want to create or update wiki pages, you can do it directly.
+```
+Wiki pages are more pleasant with pictures and illustration but github requires to give a link. To avoid to lost pictures in a future if it is store anywhere on internet, you can use [this page](https://github.com/alekmaul/pvsneslib/issues/26) especially did for it. To upload your image, just add a comment, copy/paste it in the page and copy hyperlink created.
 
 ### I want to ask something
 
