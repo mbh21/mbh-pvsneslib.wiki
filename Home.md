@@ -23,26 +23,26 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 - [What are .it files ?](#what-are-it-files-)
 - [How to convert .mid to .it ?](#how-to-convert-mid-to-it-)
 
-**[Common errors](#CommonErrorsSection)**
+**[Common errors](#common-errors)**
 
-- [What is CHECH_HEADERS error ?](#CommonErrorsSection_1)
-- [Colors of my loaded picture are wrong](#CommonErrorsSection_2)
-- [I get FIX_LABELS error when i build my project](#CommonErrorsSection_3)
-- [Can i load sprites in 0x0000 ?](#CommonErrorsSection_4)
-- [Why HDMA channel 0 doesn't work ?](#CommonErrorsSection_5)
-- [Soundbank files are missing in music samples](#CommonErrorsSection_6)
-- [My music has some glitch during playing](#CommonErrorsSection_7)
-- [Programmer's Notepad add text anywhere when i compile](#CommonErrorsSection_8)
-- [Font system doesn't work with some background mode](#CommonErrorsSection_9)
-- [How to build tcc 816 provided with PVSneslib sources ?](#CommonErrorsSection_10)
-- [I get the error "echo: command not found"](#CommonErrorsSection_11)
-- [On Linux i get : "fatal error: bits/libc-header-start.h"](#CommonErrorsSection_12)
-- [Using malloc with PVSneslib](#CommonErrorsSection_13)
+- [What is CHECH_HEADERS error ?](#what-is-chech_headers-error-)
+- [Colors of my loaded picture are wrong](#colors-of-my-loaded-picture-are-wrong)
+- [I get FIX_LABELS error when i build my project](#i-get-fix_labels-error-when-i-build-my-project)
+- [Can i load sprites in 0x0000 ?](#can-i-load-sprites-in-0x0000-)
+- [Why HDMA channel 0 doesn't work ?](#why-hdma-channel-0-doesn-t-work-)
+- [Soundbank files are missing in music samples](#soundbank-files-are-missing-in-music-samples)
+- [My music has some glitch during playing](#my-music-has-some-glitch-during-playing)
+- [Programmer's Notepad add text anywhere when i compile](#programmer-s-notepad-add-text-anywhere-when-i-compile)
+- [Font system doesn't work with some background mode](#how-to-build-tcc-816-provided-with-pvsneslib-sources-)
+- [How to build tcc 816 provided with PVSneslib sources ?](#how-to-build-tcc-816-provided-with-pvsneslib-sources-)
+- [I get the error "echo: command not found"](#i-get-the-error-echo-command-not-found)
+- [On Linux i get : "fatal error: bits/libc-header-start.h"](#on-linux-i-get-fatal-error-bits-libc-header-start-h)
+- [Using malloc with PVSneslib](#using-malloc-with-pvsneslib)
 
-**[Maps](#MapsSection)**
+**[Maps](#maps)**
 
-- [How to create maps with 16x16 tiles ?](#MapsSection_1)
-- [Backgrounds begin at x = 0 and y = 1](#MapsSection_2)
+- [How to create maps with 16x16 tiles ?](#how-to-create-maps-with-16x16-tiles-)
+- [Backgrounds begin at x = 0 and y = 1](#backgrounds-begin-at-x-0-and-y-1)
 ---
 
 ## Miscellaneous
