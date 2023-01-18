@@ -312,9 +312,9 @@ You will notice this when your project gives a strange error during compilation.
 The output system is only available for **BG_MODE1**. If you need it in other modes, you need to develop it.
 
 
-### How to build tcc 816 provided with PVSneslib sources ?
+### How to build tcc 816 provided with PVSnesLib sources ?
 
-Go to tcc-65816 directory, then execute **./configure** command to create the config.mak file.
+Go to the tcc-65816 directory, then execute **./configure** command to create the config.mak file.
 If you are on windows and get an error like "'.' is not recognized as an internal or external command", you probably need to execute the **sh** command before.
 After this command, you can build tcc by doing : **make 816-tcc.exe**
 
@@ -331,9 +331,9 @@ When building some tools on Linux like **snestools**, if you get the error _/usr
 
 ### Using malloc with PVSneslib
 
-I want to use malloc in my program, so I am trying something like this: u16 *myHudBuffer = (u16*)malloc(160*sizeof(u16)); but it is not working. malloc requires stdlib.h which I think does not work with pvsneslib.
+I want to use malloc in my program, so I am trying something like this: u16 *myHudBuffer = (u16*)malloc(160*sizeof(u16)); but it is not working. malloc requires stdlib.h which I think does not work with PVSnesLib.
 
-You can't use malloc with PVSneslib, you need to declare an array with a fixed size, u16 myHudBuffer[160] in this case.
+Instead, you need to declare an array with a fixed size, u16 myHudBuffer[160] in this case.
 
 
 ## Maps
@@ -346,7 +346,7 @@ The "-gs" parameter (for "graphic size") in gfx2snes is only applied to sprites.
 
 ### Backgrounds begin at x = 0 and y = 1
 
-It is not a bug and it is linked to a technical constraint :
+It is not a bug and it is linked to a technical constraint of the SNES:
 
 > Note that many games will set their vertical scroll values to -1 rather than 0. This is because the SNES loads OBJ data for each scanline during the previous scanline. The very first line, though, wouldn't have any OBJ data loaded! So the SNES doesn't actually output scanline 0, although it does everything to render it.
 
