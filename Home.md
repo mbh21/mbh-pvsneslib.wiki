@@ -87,11 +87,11 @@ You just need to execute `git submodule update --remote --merge` but please keep
 
 ## About the lib
 
-### <a name="AboutPVsneslib_1"/>Is it possible to rotate a picture ?
+### Is it possible to rotate a picture ?
 
 Only background in mode7 can be rotate.
 
-### <a name="AboutPVsneslib_2"/>What is the function to clear text ?
+### What is the function to clear text ?
 
 There is no function to clear text directly, you need to draw spaces on text instead like that :
 ```
@@ -100,18 +100,18 @@ consoleDrawText(1,2,"some text on the screen");
 consoleDrawText(1,2,"                       ");
 ```
 
-### <a name="AboutPVsneslib_3"/>How can i display special characters in text ?
+### How can i display special characters in text ?
 
 PVSneslib let you manage only characters from ascii code 32 to 127. If you need other characters, you have to implement it yourself (and share it with the community !).
 For more informations about text in PVSneslib, you can consult [this page](https://github.com/alekmaul/pvsneslib/wiki/Input-and-Output)
 
-### <a name="AboutPVsneslib_4"/>How to create random number ?
+### How to create random number ?
 
 If you want to create random numbers, you can use rand() function available in PVSnesLib. You do not need to initialise something, it is managed by the library.
 rand() function will works only if you assigned its result to `u16` variable type.
 To limit numbers between values like 0 and 50, you have to do `(rand() % 50)`. But keep in mind that modulos, multiplications and division operations are very very slow on 65C816 processor used by SNES and try to avoid using it when possible.
 
-### <a name="AboutPVsneslib_5"/>What is the goal of each tool ?
+### What is the goal of each tool ?
 
 - bin2txt : convert binary file to text file to include it directly in your project. It is used to include the file generated (with TASM tool) for spc700 CPU (audio) directly in PVSneslib source code.
 
@@ -132,24 +132,24 @@ Remember you that we have a lot of constraints on SNES and each parameter of the
 
 - wla-65816 and wlalink : these tools are assembler to convert your .asm files to .obj files (code readable by 65c816). Wlalink is the linker that "merge" all files.
 
-### <a name="AboutPVsneslib_6"/>What are .it files ?
+### What are .it files ?
 
 .it files are impulse tracker files, a music format near of SNES one (.spc files). It is used because it managed many channels like the SNES and a tool is provided with PVSnesLib (smconv) to convert it to soundbanks.
 [Schism Tracker](http://schismtracker.org/) can be used to open this files, it is a reimplementation of Impulse Tracker
 
-### <a name="AboutPVsneslib_7"/>How to convert .mid to .it ?
+### How to convert .mid to .it ?
 
 [OpenMPT (Open ModPlug Tracker)](https://openmpt.org/features) is able to do it !
 
 ---
 
-## <a name="CommonErrorsSection"/>Common errors
+## Common errors
 
-### <a name="CommonErrorsSection_1"/>What is CHECH_HEADERS error ?
+### What is CHECH_HEADERS error ?
 
 Your game have to be build with same parameters than we have in PVSnesLib header. This is because .obj files from the library are embedded with .obj files of you project which contains its own header too. It is an improvement to do with PVSnesLib!
 
-### <a name="CommonErrorsSection_2"/>Colors of my loaded picture are wrong
+### Colors of my loaded picture are wrong
 
 It is an issue with your color palette. We do not recommend to use MS Paint which mix color strangly. You can use [Graphics Gale](https://graphicsgale.com/us/) software if you want to edit easily your colors.
 This is a sample when editing sprite with MS Paint from DynamicSprite sample:
@@ -173,7 +173,7 @@ Now, import your new palette file in Graphics gale. In the "Load Palette" window
 
 Do not forget to clean your project (with make clean command) to try your new sprite.
 
-### <a name="CommonErrorsSection_3"/>I get FIX_LABELS error when i build my project
+### I get FIX_LABELS error when i build my project
 
 It is recommended to split your code in multiple files but do not declare global variables in .h files.
 Declare the variable within your .c source file:
@@ -213,19 +213,19 @@ and do not forget to protect your header files from multiple inclusion:
 #endif
 ```
 
-### <a name="CommonErrorsSection_4"/>Can i load sprites in 0x0000 ?
+### Can i load sprites in 0x0000 ?
 
 Yes, you can do it but remember that PVSneslib text management begin at 0x0000. So if you want to use font system provided with the library, you need to begin after.
 
-### <a name="CommonErrorsSection_5"/>Why HDMA channel 0 doesn't work ?
+### Why HDMA channel 0 doesn't work ?
 
 HDMA channel 0 is used internally for all DMA functions.
 
-### <a name="CommonErrorsSection_6"/>Soundbank files are missing in music samples
+### Soundbank files are missing in music samples
 
 Soundbank files (sounbank.asm and soundbank.h) are automatically generated in music sample when your project is compiled. To manage the project, this files are added in project tree but not in the folder like other generated files (.pal, .map, ...).
 
-### <a name="CommonErrorsSection_7"/>My music has some glitch during playing
+### My music has some glitch during playing
 
 This is because you didn't respect snesmod requirements! It should be very useful to implement a tool to manage it automatically if possible... Take a look of pvsneslib_snesmod.txt in pvsneslib and follow this advices from **KungFuFurby** :
 
@@ -292,48 +292,48 @@ This is because you didn't respect snesmod requirements! It should be very usefu
 > to modify the patterns so that the note off commands go where the note
 > would originally play, and the new note is put on another channel.
 
-### <a name="CommonErrorsSection_8"/>Programmer's Notepad add text anywhere when i compile
+### Programmer's Notepad add text anywhere when i compile
 
 You will note it when your project will give strange error during compilation. This is because some pieces of code are paste anywhere. In this case, save your project and close Programmer's Notepad. Open the file that don't compile **with an other tool** (like a simple Notepad) to remove bad lines and save it. Then you can continue with Programmer's Notepad software.
 
-### <a name="CommonErrorsSection_9"/>Font system doesn't work with some background mode
+### Font system doesn't work with some background mode
 
 The output system is only available for **BG_MODE1**. If you need it in other mode, you need to develop it.
 
 
-### <a name="CommonErrorsSection_10"/>How to build tcc 816 provided with PVSneslib sources ?
+### How to build tcc 816 provided with PVSneslib sources ?
 
 Go to tcc-65816 directory, then execute **./configure** command to create the config.mak file.
 If you are on windows and get an error like "'.' is not recognized as an internal or external command", you probably need to execute the **sh** command before.
 After this command, you can build tcc by doing : **make 816-tcc.exe**
 
 
-### <a name="CommonErrorsSection_11"/>I get the error "echo: command not found"
+### I get the error "echo: command not found"
 
 You probably have an issue with the format of your PVSNESLIB_HOME environment variable.
 The value must be in unix style (**/c/snesdev** instead of **c:\\snesdev**) to avoid this issue. The variable can be created with this command line : `setx PVSNESLIB_HOME "/c/snesdev"`
 
 
-### <a name="CommonErrorsSection_12"/>On Linux i get : "fatal error: bits/libc-header-start.h"
+### On Linux i get : "fatal error: bits/libc-header-start.h"
 
 When building some tools on Linux like **snestools**, if you get the error _/usr/include/stdlib.h:25:10: fatal error: bits/libc-header-start.h: no such file or directory_, it is related to the -m32 CFLAG provided in the makefile, you probably forgot to install some libraries from gcc. For example on Ubuntu, you just have to install **gcc-multilib** by executing `sudo apt-get install gcc-multilib`
 
-### <a name="CommonErrorsSection_13"/>Using malloc with PVSneslib
+### Using malloc with PVSneslib
 
 I want to use malloc in my program, so I am trying something like this: u16 *myHudBuffer = (u16*)malloc(160*sizeof(u16)); but it is not working. malloc requires stdlib.h which I think does not work with pvsneslib.
 
 You can't use malloc with PVSneslib, you need to declare an array with a fixed size, u16 myHudBuffer[160] in this case.
 
 
-## <a name="MapsSection"/>Maps
+## Maps
 
-### <a name="MapsSection_1"/>How to create maps with 16x16 tiles ?
+### How to create maps with 16x16 tiles ?
 
 It is not possible to load maps with 16x16 tiles with the existing version of gfx2snes. You need to use 8x8 tiles or update the tool !
 The "-gs" parameter (for "graphic size") in gfx2snes is only applied to sprites.
 
 
-### <a name="MapsSection_2"/>Backgrounds begin at x = 0 and y = 1
+### Backgrounds begin at x = 0 and y = 1
 
 It is not a bug and it is linked to a technical constraint :
 
