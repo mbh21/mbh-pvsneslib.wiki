@@ -32,11 +32,11 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 - [Why HDMA channel 0 doesn't work ?](#why-hdma-channel-0-doesnt-work-)
 - [Soundbank files are missing in music samples](#soundbank-files-are-missing-in-music-samples)
 - [My music has some glitch during playing](#my-music-has-some-glitch-during-playing)
-- [Programmer's Notepad add text anywhere when i compile](#programmer-s-notepad-add-text-anywhere-when-i-compile)
+- [Programmer's Notepad add text anywhere when i compile](#programmers-notepad-add-text-anywhere-when-i-compile)
 - [Font system doesn't work with some background mode](#how-to-build-tcc-816-provided-with-pvsneslib-sources-)
 - [How to build tcc 816 provided with PVSneslib sources ?](#how-to-build-tcc-816-provided-with-pvsneslib-sources-)
 - [I get the error "echo: command not found"](#i-get-the-error-echo-command-not-found)
-- [On Linux i get : "fatal error: bits/libc-header-start.h"](#on-linux-i-get-fatal-error-bits-libc-header-start-h)
+- [On Linux i get : "fatal error: bits/libc-header-start.h"](#on-linux-i-get-fatal-error-bitslibc-header-starth)
 - [Using malloc with PVSneslib](#using-malloc-with-pvsneslib)
 
 **[Maps](#maps)**
