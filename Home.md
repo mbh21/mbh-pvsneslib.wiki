@@ -88,7 +88,7 @@ Yes, some people worked on it and created a docker image that you can find [here
 
 ### How to update WLA submodule to the latest commit ?
 
-You just need to execute `git submodule update --remote --merge` but please keep in mind that upgrading WLA may impact PVSnesLib and require you to fully test it.
+You just need to execute `git submodule update --remote --merge` but please keep in mind that upgrading WLA may impact PVSnesLib. Be sure that you fully test it.
 
 ---
 
