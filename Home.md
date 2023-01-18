@@ -53,30 +53,34 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 - MBH Note: This section talks about being able to edit wiki pages directly. Should this be removed?
 ```
 
-PVSneslib's main developer and community will be happy! You can create a fork of this project and submit your code by pull request. If you want to create or update wiki pages, you can do it directly. Wiki pages are more pleasant with pictures and illustration but github requires to give a link. To avoid to lost pictures in a future if it is store anywhere on internet, you can use [this page](https://github.com/alekmaul/pvsneslib/issues/26) especially did for it. To upload your image, just add a comment, copy/paste it in the page and copy hyperlink created.
+PVSneslib's main developer and community will be happy! You can create a fork of this project and submit your code by pull request. If you want to create or update wiki pages, you can do it directly. Wiki pages are more pleasant with pictures and illustration but GitHub requires to give a link. To avoid to lost pictures in a future if it is store anywhere on internet, you can use [this page](https://github.com/alekmaul/pvsneslib/issues/26) especially did for it. To upload your image, just add a comment, copy/paste it in the page and copy hyperlink created.
 
 ### I want to ask something
+
+```diff
+- MBH Note: Should we include the Discord channel here?
+```
 
 There is no more official forum for PVSneslib. The best thing to do is to ask on [Snesdev](https://forums.nesdev.com/viewforum.php?f=12) forum.
 
 ### I found a bug. What can i do ?
 
-Please create a minimal code to reproduce it then create an [issue](https://github.com/alekmaul/pvsneslib/issues) on github explaining the bug.
+Please create a minimal code to reproduce it then create an [issue](https://github.com/alekmaul/pvsneslib/issues) on Github explaining the bug.
 
-### Can we create Hirom games with the lib ?
+### Can we create HiROM games with the lib ?
 
-No, PVSneslib currenty manage Lorom games only but maybe it will implemented in future !
+No, PVSnesLib currenty works with LoROM games only but it may be implemented in the future !
 
-### Where comes from PVSnesLib name ?
+### Why is it called PVSnesLib ?
 
-The library could not be named LibSnes because an other project with same name was already existing. 
+The library could not be named LibSnes because another project with the same name already existed.
 The "PV" letters comes from **P**ortablde**V**, the name of Alekmaul's [website](https://www.portabledev.com).
 
 ### I would like to share my project with PVSneslib community
 
-It is a very good idea and the community will be probably happy to study it. But we cannot add your code with others examples in PVsneslib because we need to keep it up to date for each improvement of PVSneslib.
+That's great! The community will probably be happy to study it. However, we cannot include your code with the others examples in PVSnesLib because we need to keep it up to date for each improvement of PVSnesLib.
 
-In this case, we recommend you to upload it on your github page and create a wiki page here to present it.
+In this case, we recommend you to upload it on your GitHub page and create a wiki page here to present it.
 
 ### Is it possible to use Docker ?
 
@@ -84,7 +88,7 @@ Yes, some people worked on it and created a docker image that you can find [here
 
 ### How to update WLA submodule to the latest commit ?
 
-You just need to execute `git submodule update --remote --merge` but please keep in mind that upgrading WLA has often impact on PVSneslib and require to be fully tested.
+You just need to execute `git submodule update --remote --merge` but please keep in mind that upgrading WLA may impact PVSnesLib and require you to fully test it.
 
 ---
 
@@ -96,23 +100,23 @@ Only background in mode7 can be rotate.
 
 ### What is the function to clear text ?
 
-There is no function to clear text directly, you need to draw spaces on text instead like that :
+There is no function to clear text directly. However, you can use spaces to replace text like this:
 ```
 consoleDrawText(1,2,"some text on the screen");
 // will be cleared with :
 consoleDrawText(1,2,"                       ");
 ```
 
-### How can i display special characters in text ?
+### How can I display special characters in text ?
 
-PVSneslib let you manage only characters from ascii code 32 to 127. If you need other characters, you have to implement it yourself (and share it with the community !).
-For more informations about text in PVSneslib, you can consult [this page](https://github.com/alekmaul/pvsneslib/wiki/Input-and-Output)
+PVSnesLib only lets you manage characters from ASCII code 32 to 127. If you need other characters, you have to implement it yourself (and share it with the community !).
+For more information about text in PVSnesLib, you can consult [this page](https://github.com/alekmaul/pvsneslib/wiki/Input-and-Output)
 
 ### How to create random number ?
 
-If you want to create random numbers, you can use rand() function available in PVSnesLib. You do not need to initialise something, it is managed by the library.
-rand() function will works only if you assigned its result to `u16` variable type.
-To limit numbers between values like 0 and 50, you have to do `(rand() % 50)`. But keep in mind that modulos, multiplications and division operations are very very slow on 65C816 processor used by SNES and try to avoid using it when possible.
+If you want to create random numbers, you can use the rand() function available in PVSnesLib. You do not need to initialise anything as it is managed by the library.
+The rand() function will work only if you assign its result to a `u16` variable type.
+To limit numbers between values like 0 and 50, you have to do `(rand() % 50)`. But keep in mind that modulo, multiplication and division operations are very very slow on the 65C816 processor used by SNES. So try to avoid using it when possible.
 
 ### What is the goal of each tool ?
 
