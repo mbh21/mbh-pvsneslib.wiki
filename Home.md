@@ -29,7 +29,7 @@ The remaining entries here on the unofficial FAQ are maintained by the community
 - [Colors of my loaded picture are wrong](#colors-of-my-loaded-picture-are-wrong)
 - [I get FIX_LABELS error when i build my project](#i-get-fix_labels-error-when-i-build-my-project)
 - [Can i load sprites in 0x0000 ?](#can-i-load-sprites-in-0x0000-)
-- [Why HDMA channel 0 doesn't work ?](#why-hdma-channel-0-doesn-t-work-)
+- [Why HDMA channel 0 doesn't work ?](#why-hdma-channel-0-doesnt-work-)
 - [Soundbank files are missing in music samples](#soundbank-files-are-missing-in-music-samples)
 - [My music has some glitch during playing](#my-music-has-some-glitch-during-playing)
 - [Programmer's Notepad add text anywhere when i compile](#programmer-s-notepad-add-text-anywhere-when-i-compile)
