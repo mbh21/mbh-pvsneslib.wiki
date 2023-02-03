@@ -1,9 +1,8 @@
 # Tutorial 1
 ## Before Beginning
-
 Before beginning it is assumed you already have installed PVSnesLib and know how to compile and use the sample games in snes-examples.
 
-##The files
+## The files
 The following files will be typically found in your project:
 
 * Makefile - this is the file that determines how the various components of your project get compiled
