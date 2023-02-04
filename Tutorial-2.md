@@ -30,7 +30,6 @@ The whole game does not need to use the same mode. If you want to switch to a di
 
 When issuing the above command, the priority of layers is as follows:
 
-* BG3 tiles with priority 1
 * Sprites with priority 3
 * BG1 tiles with priority 1
 * BG2 tiles with priority 1
@@ -42,4 +41,6 @@ When issuing the above command, the priority of layers is as follows:
 * Sprites with priority 0
 * BG3 tiles with priority 0
 
-Note, that we can set priority of different sprites and different tiles. When dealing with tiles, the priority bit can either be 0 or 1. This is the o as specified in `vhopppcc cccccccc`.
+Note, that we can set priority of different sprites and different tiles. When dealing with tiles, the priority bit can either be 0 or 1. This is the `o` (third bit) as specified in `vhopppcc cccccccc`.
+
+The ones higher up in the list are closer to the front of the tv screen, and therefore can block what is behind. You will notice that any tiles on BG1 with a priority bit of 1, will be in front of all other tiles. BG3 tiles without the priority bit set will be behind all the other tiles. In this case BG3 might be used for a distant background layer.
