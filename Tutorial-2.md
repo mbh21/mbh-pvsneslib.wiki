@@ -17,5 +17,6 @@ The most common mode is Mode 1. Mode 1 allows the following:
 1. You want to set set the transparent color to a color that you will not use in tiles that use that palette. A common color to use for transparency is magenta (#ff00ff).
 1. If the transparent color is used in any upper layer graphics, you will see the lower layer graphics through the transparent areas.
 1. If the transparent color is used in the lower layer, and no upper layer graphics hide it, the lowest layer will end up being the color used as the transparency (so in the above example, you would see the magenta color show up).
-1. Since you have 8 palette rows for tiles and up to 16 colors per tile, you end up with a maximum of 128 colors on the screen for each background layer. An additional 128 colors would be available for sprites. 
+1. Since you have 8 palette rows for tiles and up to 16 colors per row, you end up with a maximum of 128 colors on the screen to be used by your backgrounds. An additional 128 colors would be available for sprites. If you subtract the transparent color (first color) of each row, you end up with 120 useable colors for your background and 120 colors for sprites.
+1. You can have more colors
 
