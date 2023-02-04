@@ -42,3 +42,14 @@ Let's look at a few of the more useful options:
 * -po# - The number of colors to output in the file.
 * -pe# - The palette entry to add to the map tiles. This actually puts the palette number in the .map file. So if you specify `-pe3`, it will specify `011` in the `ppp` bits of `vhopppcc cccccccc`. Remember, that the palette number starts at 0. So specifying a palette value of 3 actually is the 4th palette entry.
 * -fpng - specifies that you are using a .png file rather than a .bmp file for your original source image.
+
+### Gfx2Snes at the command prompt
+To run gfx2snes at the command prompt you might use a command like this (depending on your directory structure):
+
+`C:\snesdev\tools\gfx2snes\gfx2snes.exe -gs8 -pc16 -po16 -pe4 -fpng -n mytiles.png
+
+### Gfx2Snes in your Makefile
+A similar command as above specified in your Makefile might look something like this:
+
+`mytiles.pic: mytiles.png
+     $(GFXCONV) -gs8 -pc16 -po16 -pe4 -fpng -n $<
