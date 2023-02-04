@@ -42,4 +42,4 @@ When issuing the above command, the priority of layers is as follows:
 * Sprites with priority 0
 * BG3 tiles with priority 0
 
-Note, that we can set priority of different sprites and different tiles. When dealing with tiles, the priority bit can either be 0 or 1. 
+Note, that we can set priority of different sprites and different tiles. When dealing with tiles, the priority bit can either be 0 or 1. This is the o as specified in `vhopppcc cccccccc`.
