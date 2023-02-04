@@ -44,3 +44,26 @@ When issuing the above command, the priority of layers is as follows:
 Note, that we can set priority of different sprites and different tiles. When dealing with tiles, the priority bit can either be 0 or 1. This is the `o` (third bit) as specified in `vhopppcc cccccccc`.
 
 The ones higher up in the list are closer to the front of the tv screen, and therefore can block what is behind. You will notice that any tiles on BG1 with a priority bit of 1, will be in front of all other tiles. BG3 tiles without the priority bit set will be behind all the other tiles. In this case BG3 might be used for a distant background layer.
+
+## Setting Mode 1 in PVSnesLib with BG3 High Priority
+
+There is a special case where you can set BG3 to have a special high priority. This is achieved by using the following command:
+
+`setMode(BG_MODE1, BG3_MODE1_PRORITY_HIGH);`
+
+When issuing this command, the priority of layers is as follows:
+
+BG3 tiles with priority 1
+Sprites with priority 3
+BG1 tiles with priority 1
+BG2 tiles with priority 1
+Sprites with priority 2
+BG1 tiles with priority 0
+BG2 tiles with priority 0
+Sprites with priority 1
+Sprites with priority 0
+BG3 tiles with priority 0
+
+You will notice that the only difference is between this list and the previous one is where `BG3 tiles with priority 1` appears. In this case it is the highest up. That means that when using the `BG3_MODE1_PRORITY_HIGH` option, any tiles on BG3 3 that have the priority bit set to 1 will appear in front of anything else. This is useful when using an onscreen HUD that needs to always be shown on top of everything else. 
+
+When using this option, you probably also want to use 
