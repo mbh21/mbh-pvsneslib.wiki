@@ -17,3 +17,7 @@ The most common mode is Mode 1. Mode 1 allows the following:
 * You want to set set the transparent color to a color that you will not use in tiles that use that palette. A common color to use for transparency is magenta (#ff00ff).
 * If the transparent color is used in any upper layer graphics, you will see the lower layer graphics through the transparent areas.
 * If the transparent color is used in the lower layer, and no upper layer graphics hide it, the lowest layer will end up being the color used as the transparency (so in the above example, you would see the magenta color show up).
+
+1. aoua
+1. aoeueo
+1. oueu
