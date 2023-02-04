@@ -18,4 +18,4 @@ The following files will be typically found in your project:
 * myfile.pal - This is your palette data
 * myfile.map - This is your map data. It is in `vhopppcc cccccccc` format where `ppp` represents the palette number and `cc cccccccc` represents the tile index.
 * mygame.sym - This is the symbol table. It helps to convert human readable labels to their proper address in memory.
-* mygame.sfc - This is the ROM of your game. After you compile it this is what you get. This is the only file you need to be able to use your finished game.
+* mygame.sfc - This is the ROM of your game. After you compile your project this is what you get. This is the only file you need to be able to use your finished game. The other files are not important. Of course, you still need to keep your .c, .h, data.asm, and Makefile files to make changes to your game. Having a good backup strategy in place is important.
