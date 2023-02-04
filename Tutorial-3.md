@@ -2,7 +2,7 @@
 
 ## A simple game
 
-Okay, this is not really a game. But this tutorial will introduce you to the basic structure needed to create your games.
+Okay, this is not really a game. But this tutorial will lay the groundwork needed for you to start building your own games.
 
 ## Your tileset
 
