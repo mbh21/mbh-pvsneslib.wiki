@@ -6,7 +6,7 @@ There are seven modes in available to be used for SNES games. Currently PVSnesLi
 
 The most common mode is Mode 1. Mode 1 allows the following:
 
-1. 1, 2, or 3 backgrounds (You do not have to use all 3)
+1. You can use up to 3 background layers (You do not have to use all 3)
 1. Backgrounds 1 and 2 allow you to use up to 16 colors for each tile
 1. Background 3 allows you to use up to 4 colors for each tile
 1. In general, palettes are broken up into 16 rows of 16 colors.
