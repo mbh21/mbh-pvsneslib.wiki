@@ -53,3 +53,6 @@ A similar command as above specified in your Makefile might look something like 
 
 mytiles.pic: mytiles.png<br />
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$(GFXCONV) -gs8 -pc16 -po16 -pe4 -fpng -n $&lt;
+
+## More about the Makefile
+
