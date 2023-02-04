@@ -20,3 +20,26 @@ The most common mode is Mode 1. Mode 1 allows the following:
 1. Since you have 8 palette rows for tiles and up to 16 colors per row, you end up with a maximum of 128 colors on the screen to be used by your backgrounds. An additional 128 colors would be available for sprites. If you subtract the transparent color (first color) of each row, you end up with 120 useable colors for your background and 120 colors for sprites.
 1. When you use color math you can actually get thousands of colors on the screen by making use of different transparency and combination effects. However, this takes a lot of understanding and is beyond the scope of these tutorials.
 
+## Setting Mode 1 in PVSnesLib
+
+To set Mode 1, you simply invoke the following command in your .c file:
+
+`setMode(BG_MODE1, 0);`
+
+The whole game does not need to use the same mode. If you want to switch to a different mode for a different part of the game you can do that.
+
+When issuing the above command, the priority of layers is as follows:
+
+* BG3 tiles with priority 1
+* Sprites with priority 3
+* BG1 tiles with priority 1
+* BG2 tiles with priority 1
+* Sprites with priority 2
+* BG1 tiles with priority 0
+* BG2 tiles with priority 0
+* Sprites with priority 1
+* BG3 tiles with priority 1
+* Sprites with priority 0
+* BG3 tiles with priority 0
+
+Note, that we can set priority of different sprites and different tiles. When dealing with tiles, the priority bit can either be 0 or 1. 
