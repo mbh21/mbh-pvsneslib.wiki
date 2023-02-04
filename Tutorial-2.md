@@ -64,6 +64,6 @@ When issuing this command, the priority of layers is as follows:
 * Sprites with priority 0
 * BG3 tiles with priority 0
 
-You will notice that the only difference is between this list and the previous one is where `BG3 tiles with priority 1` appears. In this case it is the highest up. That means that when using the `BG3_MODE1_PRORITY_HIGH` option, any tiles on BG3 3 that have the priority bit set to 1 will appear in front of anything else. This is useful when using an onscreen HUD that needs to always be shown on top of everything else. 
+You will notice that the only difference between this list and the previous one is where `BG3 tiles with priority 1` appears. In this case it is the highest up. That means that when using the `BG3_MODE1_PRORITY_HIGH` option, any tiles on BG3 3 that have the priority bit set to 1 will appear in front of anything else. This is useful when using an onscreen HUD that needs to always be shown on top of everything else. 
 
 When using this option, you probably also want to use `-mp` option when using gfx2snes to convert your HUD tileset.
