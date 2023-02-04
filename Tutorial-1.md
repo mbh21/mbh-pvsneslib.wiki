@@ -52,5 +52,4 @@ To run gfx2snes at the command prompt you might use a command like this (dependi
 A similar command as above specified in your Makefile might look something like this:
 
 mytiles.pic: mytiles.png
-
 &nbsp;&nbsp;&nbsp;&nbsp;$(GFXCONV) -gs8 -pc16 -po16 -pe4 -fpng -n $&lt;
