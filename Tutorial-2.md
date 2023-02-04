@@ -45,7 +45,7 @@ Note, that we can set priority of different sprites and different tiles. When de
 
 The ones higher up in the list are closer to the front of the tv screen, and therefore can block what is behind. You will notice that any tiles on BG1 with a priority bit of 1, will be in front of all other tiles. BG3 tiles without the priority bit set will be behind all the other tiles. In this case BG3 might be used for a distant background layer.
 
-## Setting Mode 1 in PVSnesLib with BG3 High Priority
+## Setting Mode 1 in PVSnesLib (with BG3 High Priority)
 
 There is a special case where you can set BG3 to have a special high priority. This is achieved by using the following command:
 
