@@ -18,5 +18,5 @@ The most common mode is Mode 1. Mode 1 allows the following:
 1. If the transparent color is used in any upper layer graphics, you will see the lower layer graphics through the transparent areas.
 1. If the transparent color is used in the lower layer, and no upper layer graphics hide it, the lowest layer will end up being the color used as the transparency (so in the above example, you would see the magenta color show up).
 1. Since you have 8 palette rows for tiles and up to 16 colors per row, you end up with a maximum of 128 colors on the screen to be used by your backgrounds. An additional 128 colors would be available for sprites. If you subtract the transparent color (first color) of each row, you end up with 120 useable colors for your background and 120 colors for sprites.
-1. When you use color math you can actually get thousands of colors on the screen. However, this takes a lot of understanding and is beyond the scope of these tutorials.
+1. When you use color math you can actually get thousands of colors on the screen by making use of different transparency and combination effects. However, this takes a lot of understanding and is beyond the scope of these tutorials.
 
