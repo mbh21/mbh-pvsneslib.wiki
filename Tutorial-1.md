@@ -19,3 +19,26 @@ The following files will be typically found in your project:
 * myfile.map - This is your map data. It is in `vhopppcc cccccccc` format where `ppp` represents the palette number and `cc cccccccc` represents the tile index.
 * mygame.sym - This is the symbol table. It helps to convert human readable labels to their proper address in memory.
 * mygame.sfc - This is the ROM of your game. After you compile your project this is what you get. This is the only file you need to be able to use your finished game. The other files are not important. Of course, you still need to keep your .c, .h, data.asm, and Makefile files to make changes to your game. Having a good backup strategy in place is important.
+
+## Gfx2Snes
+gfx2snes is located in the tools directory. You can run the command manually with different options at the command prompt. However, usually, you want to place the commands in your Makefile to simplify your build routine.
+
+To see what all the different options are you can open a command prompt to the gfx2snes directory and run the `gfx2snes` command. You will notice that most of the options are divided into three groups:
+
+* Commands that start with a `g` relate to the .pic graphics file that contains your tileset.
+* Commands that start with an `m` relate to the .map file that contains your map tile references
+* Commands that start with a `p` relate to the .pal file that contains your palette information for your tiles
+
+Let's look at a few of the more useful options:
+
+* -glz - compresses your tileset using the lz77 compression algorithm. This helps to reduce the size of your ROM. Later on, when you want to copy your tileset to VRAM you will want to use `LzssDecodeVram` instead of `dmaCopyVram`. Of course, you'll still use `dmaCopyVram` for storing your map data in VRAM.
+* -gs# - indicates the size of the tiles. Map tiles can be either 8px or 16px in size. Sprites can be 8px, 16px, 32px, or 64px in size.
+* -m - indicates that a .map file will be created
+* -m! - means that you do not want to create a .map file
+* -mp - sets the high priority bit for every tile referenced in the .map file. In other words, it sets third bit in `vhopppcc cccccccc` to a 1.
+* -mn - sets an offset for the image. If you have multiple tilesets that you are using on the same background, then you need to set an offset on some of them. Without an offset, your .map file will start the index of each tileset at 0. So, if you have 32 tiles in your first tileset, you may want to set the offset of your second tileset to 32 by specifying `-mn32`.
+* -mR! - No tile reduction. By default the tiles are modified to ???. However, tile reduction can also reduce quality slightly. Most of the time it is a needed tradeoff. However, if you are needing tiles to be extra crisp such as when it comes to text on the screen, then you may need to use this option.
+* -pc# - The number of colors to use for each tile. Can be either 4, 16, 128, 256. This number will depend on both the Mode and the background that you are using.
+* -po# - The number of colors to output in the file.
+* -pe# - The palette entry to add to the map tiles. This actually puts the palette number in the .map file. So if you specify `-pe3`, it will specify `011` in the `ppp` bits of `vhopppcc cccccccc`. Remember, that the palette number starts at 0. So specifying a palette value of 3 actually is the 4th palette entry.
+* -fpng - specifies that you are using a .png file rather than a .bmp file for your original source image.
