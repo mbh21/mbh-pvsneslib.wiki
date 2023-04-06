@@ -1,8 +1,10 @@
 # PVSnesLib - Tutorial 2
 
-## The Seven Modes
+## The Eight Modes
 
-There are seven modes in available to be used for SNES games. Currently PVSnesLib does not handle Modes 5 or 6.
+There are eight modes available to be used for SNES games (Mode 0 - Mode 7). Currently PVSnesLib does not handle Modes 5 or 6. The most common mode is Mode 1.
+
+## Mode 1
 
 The most common mode is Mode 1. Mode 1 allows the following:
 
