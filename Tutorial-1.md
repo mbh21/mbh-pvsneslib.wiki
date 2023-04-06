@@ -21,6 +21,9 @@ The following files will be typically found in your project:
 * mygame.sfc - This is the ROM of your game. After you compile your project this is what you get. This is the only file you need to be able to use your finished game. The other files are not important. Of course, you still need to keep your .c, .h, data.asm, and Makefile files to make changes to your game. Having a good backup strategy in place is important.
 
 ## Gfx2Snes
+
+gfx2snes is a tool that is used to handle the graphics in your game. This tool can be used to create the .pic, .pal, and .map files as shown above. Depending on the options you use, not all of these files will be created.
+
 gfx2snes is located in the tools directory. You can run the command manually with different options at the command prompt. However, usually, you want to place the commands in your Makefile to simplify your build routine.
 
 To see what all the different options are you can open a command prompt to the gfx2snes directory and run the `gfx2snes` command. You will notice that most of the options are divided into three groups:
