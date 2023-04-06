@@ -26,11 +26,13 @@ gfx2snes is a tool that is used to handle the graphics in your game. This tool c
 
 gfx2snes is located in the tools directory. You can run the command manually with different options at the command prompt. However, usually, you want to place the commands in your Makefile to simplify your build routine.
 
-To see what all the different options are you can open a command prompt to the gfx2snes directory and run the `gfx2snes` command. You will notice that most of the options are divided into three groups:
+### Options
 
-* Commands that start with a `g` relate to the .pic graphics file that contains your tileset.
-* Commands that start with an `m` relate to the .map file that contains your map tile references
-* Commands that start with a `p` relate to the .pal file that contains your palette information for your tiles
+To see what all the different options are you can open a command prompt to the `tools\gfx2snes` directory and run the `gfx2snes` command. You will notice that most of the options are divided into three groups:
+
+* Options that start with a `g` relate to the .pic graphics file that contains your tileset.
+* Options that start with an `m` relate to the .map file that contains your map tile references
+* Options that start with a `p` relate to the .pal file that contains your palette information for your tiles
 
 Let's look at a few of the more useful options:
 
