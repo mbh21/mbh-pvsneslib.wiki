@@ -100,9 +100,8 @@ Each of the lines with a `:` in them indicates a target. In this case, we have t
 
 If we run the `make` command without a target, it will always choose the first target. Our first target is called `all`, so running `make` will do the same thing as if we ran `make all`. So, in our case, running the make command will invoke the `all` target, which in turn does two things:
 
-* invokes the bitmap target
-* saves our compiled project as `Mode.sfc`
-
+1. invokes the bitmap target
+1. saves our compiled project as `Mode.sfc`
 
 <!--
 ## Your tileset
