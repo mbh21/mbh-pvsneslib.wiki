@@ -16,7 +16,7 @@ If you go through each of the examples with these 5 things in mind, you will be 
 
 ## A simple example
 
-We will be looking at the `Mode1` tutorial located in `snes-examples\graphics\Backgrounds\Mode1`.
+We will be taking an in-depth look at the `Mode1` tutorial located in `snes-examples\graphics\Backgrounds\Mode1`.
 
 ## The data.asm file
 
