@@ -14,7 +14,7 @@ When you install PVSnesLib on your system, a snes-examples folder is included. Y
 
 If you go through each of the examples with these 5 things in mind, you will be able to grasp the concepts a lot easier as we move along. You may not grasp everything right away, but do your best. The more you learn the more will sink in. These tutorials will also help you to gain better understanding of how the entire system works.
 
-## A simple example
+## An in-depth look at a simple example
 
 We will be taking an in-depth look at the `Mode1` tutorial located in `snes-examples\graphics\Backgrounds\Mode1`.
 
