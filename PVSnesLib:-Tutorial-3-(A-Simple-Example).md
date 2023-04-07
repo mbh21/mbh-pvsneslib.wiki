@@ -50,7 +50,7 @@ In this code, the first line includes the hdr.asm file which is header informati
 
 Then you have two sections defined. Each section begins with a `.section` and ends with a `.ends` (ends = end section). The sections are chunks of memory locations. Each memory chunk can only hold a certain amount of data, so we cannot put too much into each section. You may give each section any name you want. Here we call the two sections `.rodata1` and `.rodata2`. 
 
-We then load three resources into the memory: `pvsneslib.pic`, `pvsneslib.map`, and `pvsneslib.pal`.
+We then load three resources into the memory: `pvsneslib.pic`, `pvsneslib.map`, and `pvsneslib.pal`. The `.incbin` command (as it's name suggests) includes (or loads into memory) a binary file.
 
 These are the names of the files that will be generated when running gfx2snes tool (as specified in the Makefile). So, they are first generated with gfx2snes, and then loaded in memory with the data.asm file.
 
@@ -58,7 +58,6 @@ Lines that end with a colon (:) are labels. We are referencing the current memor
 
 Sometimes, we may also want a label marking the memory location at the end of our resource. Depending on what you are doing, you do not always need to access the last byte, so may choose not to define a label at the end. Again, you can name labels whatever you want them to be called, but placing a `_end` as part of the name will help you identify them easier. In the above example, labels marking the end of your data include: `patterns_end`, `map_end`, and `palette_end`.
 
-The `.incbin` (in case you were wondering) stands for "include binary" file.
 
 <!--
 ## Your tileset
