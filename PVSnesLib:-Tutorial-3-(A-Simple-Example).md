@@ -54,7 +54,9 @@ We then load three resources into the memory: `pvsneslib.pic`, `pvsneslib.map`, 
 
 These are the names of the files that will be generated when running gfx2snes tool (as specified in the Makefile). So, they are first generated with gfx2snes, and then loaded in memory with the data.asm file.
 
-Lines that begin with a colon (:) are labels. We are referencing the current memory location. We usually want a label that marks the beginning of our resources. This label points to the first byte of our resource. Sometimes, we may also want a label marking the memory location at the end of our resource. The labels that we see with `_end` in the label name, mark the last byte of our resource in memory. Depending what you are doing, you do not always need to access the last byte, so may choose not to define a label at the end.
+Lines that end with a colon (:) are labels. We are referencing the current memory location. We usually want a label that marks the beginning of our resources. This label points to the first byte of our resource. Labels marking the beginning of a memory location in the code above include: `patterns`, `map`, and `palette`. Like section names, label names can be whatever you want them to be.
+
+Sometimes, we may also want a label marking the memory location at the end of our resource. Depending on what you are doing, you do not always need to access the last byte, so may choose not to define a label at the end. Again, you can name labels whatever you want them to be called, but placing a `_end` as part of the name will help you identify them easier. In the above example, labels marking the end of your data include: `patterns_end`, `map_end`, and `palette_end`.
 
 The `.incbin` (in case you were wondering) stands for "include binary" file.
 
