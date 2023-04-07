@@ -50,6 +50,12 @@ In this code, the first line includes the hdr.asm file which is header informati
 
 Then you have two sections defined. Each section begins with a `.section` and ends with a `.ends` (ends = end section). The sections are chunks of memory locations. Each memory chunk can only hold a certain amount of data, so we cannot put too much into each section. You may give each section any name you want. Here we call the two sections `.rodata1` and `.rodata2`. 
 
+We then load three resources into the memory: `pvsneslib.pic`, `pvsneslib.map`, and `pvsneslib.pal`.
+
+Lines that begin with a colon (:) are labels. We are referencing the current memory location. We usually want a label that marks the beginning of our resources. This label points to the first byte of our resource. Sometimes, we may also want a label marking the memory location at the end of our resource. The labels that we see with `_end` in the label name, mark the last byte of our resource in memory. Depending what you are doing, you do not always need to access the last byte, so may choose not to define a label at the end.
+
+The `.incbin` (in case you were wondering) stands for "include binary data".
+
 <!--
 ## Your tileset
 
