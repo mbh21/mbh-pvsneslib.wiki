@@ -96,12 +96,38 @@ The `export` command creates a variable and adds it to the current environment. 
 
 creates an environment variable called ROMNAME and assigns the value of `Mode1` to it. Then whenever we want to use that name, we can use the variable by using `$(ROMNAME)`. Wherever we use `$(ROMNAME)` in our Makefile, it will be replaced by the text `Mode1`.
 
-Each of the lines with a `:` in them indicates a target. In this case, we have three targets: `all`, `clean`, `bitmaps`. When you run the `make` command you can specify a target such as `make clean` to specify the clean target. The clean target will invoke cleanup routines for `cleanBuildRes`, `cleanRom`, and `cleanGfx`. These are routines that are specified in the `snes_rules` file that we included near the top of our Makefile. If you look in the `snes_rules` file you will see how these routines work.
+Each of the lines with a `:` in them indicates a target. The portion to the left of the `:` is the target. The portion to the right of the `:` is the prerequisite (sometimes also called a dependancy). The prerequisite is what needs to be completed before the target is fulfilled. The prerequisite might be a command, a file to be processed, or one or more targets that must be processed first.
 
-If we run the `make` command without a target, it will always choose the first target. Our first target is called `all`, so running `make` will do the same thing as if we ran `make all`. So, in our case, running the make command will invoke the `all` target, which in turn does two things:
+In this case, we have three targets: `all`, `clean`, `bitmaps`. When you run the `make` command you can specify a target such as `make clean` to specify the clean target. The clean target will invoke cleanup routines for `cleanBuildRes`, `cleanRom`, and `cleanGfx`. These are routines that are specified in the `snes_rules` file that we included near the top of our Makefile. If you look in the `snes_rules` file you will see how these routines work.
+
+If we run the `make` command without a target, it will always choose the first target specified in our Makefile. Our first target is called `all`, so running `make` will do the same thing as if we ran `make all`. So, in our case, running the make command will invoke the `all` target, which in turn does two things:
 
 1. invokes the bitmap target
 1. saves our compiled project as `Mode.sfc`
+
+You will notice the bitmap target only has one file in it called `pvsneslib.pic`. But, how is this file created? We only have a file called `pvsneslib.bmp` which is a standard graphics file, but it's not suitable for the SNES. In reality, the gfx2snes file is actually converting the .pic to .bmp. This is because we have defined in our `snes_rules` file (that was imported near the beginning of our Makefile) the following two sections of code:
+
+```
+export GFXCONV	:=	$(PVSNESLIB_HOME)/devkitsnes/tools/gfx2snes
+```
+
+and
+
+```
+%.pic: %.bmp
+	@echo convert bitmap ... $(notdir $<)
+	$(GFXCONV) -pr -pc16 -n -gs8 -pe0 -fbmp -m $<
+```
+
+This is going to go through our Makefile, look for any .pic prerequisites, reference the related .bmp file, and run the following command:
+
+`gfx2snes -pr -pc16 -n -gs8 -pe0 -fbmp -m pvsneslib.bmp`
+
+Note: the `$<` is a reference to the first prerequisite. In this case we only have one prerequisite listed after the colon which is %.bmp. In this case, and based on what is specified in our Makefile, `$<` becomes `pvsneslib.bmp`. 
+
+This is a very simple example that only makes use of a single bmp image. If, instead, you wanted to do more complex things with your graphics conversion, such as working with multiple graphics or tilesets, or using a .png image, you will probably want to call gfx2snes yourself with your own parameters specified.
+
+<!-- Do Makefiles need TABS or can they use spaces? -->
 
 <!--
 ## Your tileset
