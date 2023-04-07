@@ -56,7 +56,7 @@ These are the names of the files that will be generated when running gfx2snes to
 
 Lines that begin with a colon (:) are labels. We are referencing the current memory location. We usually want a label that marks the beginning of our resources. This label points to the first byte of our resource. Sometimes, we may also want a label marking the memory location at the end of our resource. The labels that we see with `_end` in the label name, mark the last byte of our resource in memory. Depending what you are doing, you do not always need to access the last byte, so may choose not to define a label at the end.
 
-The `.incbin` (in case you were wondering) stands for "include binary data".
+The `.incbin` (in case you were wondering) stands for "include binary" file.
 
 <!--
 ## Your tileset
