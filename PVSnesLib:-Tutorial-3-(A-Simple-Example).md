@@ -98,7 +98,10 @@ creates an environment variable called ROMNAME and assigns the value of `Mode1` 
 
 Each of the lines with a `:` in them indicates a target. In this case, we have three targets: `all`, `clean`, `bitmaps`. When you run the `make` command you can specify a target such as `make clean` to specify the clean target. The clean target will invoke cleanup routines for `cleanBuildRes`, `cleanRom`, and `cleanGfx`. These are routines that are specified in the `snes_rules` file that we included near the top of our Makefile. If you look in the `snes_rules` file you will see how these routines work.
 
-If we run the `make` command without a target, it will always choose the first target. Our first target is called `all`, so running `make` will do the same thing as if we ran `make all`. So, in our case, running the make command will invoke the `all` target, which in turn invokes the bitmap target and saves our compiled project as `Mode.sfc`.
+If we run the `make` command without a target, it will always choose the first target. Our first target is called `all`, so running `make` will do the same thing as if we ran `make all`. So, in our case, running the make command will invoke the `all` target, which in turn does two things:
+
+* invokes the bitmap target
+* saves our compiled project as `Mode.sfc`
 
 
 <!--
