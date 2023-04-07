@@ -46,7 +46,9 @@ palette_end:
 
 .ends
 ```
+In this code, the first line includes the hdr.asm file which is header information for how the ROM file is created. Unless you are doing something advanced, you will typically not need to change anything in the hdr.asm file.
 
+Then you have two sections defined. Each section begins with a `.section` and ends with a `.ends` (ends = end section). The sections are chunks of memory locations. Each memory chunk can only hold a certain amount of data, so we cannot put too much into each section. You may give each section any name you want. Here we call the two sections `.rodata1` and `.rodata2`. 
 
 <!--
 ## Your tileset
