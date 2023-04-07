@@ -127,6 +127,18 @@ Note: the `$<` is a reference to the first prerequisite. In this case we only ha
 
 This is a very simple example that only makes use of a single bmp image. If, instead, you wanted to do more complex things with your graphics conversion, such as working with multiple graphics or tilesets, or using a .png image, you will probably want to call gfx2snes yourself with your own parameters specified.
 
+The final step of our Makefile is the prerequisite that says `$(ROMNAME).sfc`. Or, in our case `Mode1.sfc`. This again makes use of the `snes_rules` file. In our `snes_rules` file is a line `%.sfc: $(OFILES)`. This section of code creates both a .sym file and a .sfc file. If you look at this block of code you will also notice a `$@` which indicates the name of our target. In this case `Mode1.sfc`.
+
+### Running the `make` command
+
+So, to reiterate everything above, when we run the `make` command the following takes place:
+
+1. Based on rules in snes_rules, the pvsneslib.bmp is converted to a pvseslib.pic file
+1. Based on rules in snes_rules, all c and asm files are compiled and linked to give us the resulting Mode1.sfc file
+1. Base on rules in snes_rules, a Mode1.sym file is also created
+
+
+
 <!-- Do Makefiles need TABS or can they use spaces? -->
 
 <!--
