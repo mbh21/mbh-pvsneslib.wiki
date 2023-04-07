@@ -138,7 +138,41 @@ So, to reiterate everything above, when we run the `make` command the following 
 1. Based on rules in snes_rules, all c and asm files are compiled and linked to give us the resulting Mode1.sfc file
 1. Base on rules in snes_rules, a Mode1.sym file is also created
 
+## Cleaning your project before compling
 
+Generally it is a good idea to clean your project before compiling it. Cleaning your project removes all generated files from your project directory, so that you are left with the base source files. You can sometimes get away with not cleaning your project directory, however, this can often lead to problems. It is therefore recommended to always clean before compiling. To clean your project run the command:
+
+`make clean`
+
+Based on our makefile, when you invoke this command, the following prerequisities are run: `cleanBuildRes`, `cleanRom`, `cleanGfx`. These prerequisites are all defined in the `snes_rules` file. You can look at each of these targets in that file to see what is removed.
+
+## Compiling after modifying your project code
+
+Based on the above information, whenever you update your project code, you probably want to do a two step compilation process as follows:
+
+1. make clean
+1. make
+
+## Automating the build process on Windows
+
+Rather than opening a command prompt, navigating to the correct directory, and issuing the above commands, you may want to forgo using the command prompt and just create a batch script to run the commands for you. 
+
+You can create a batch script called 0compile.bat with the following lines in it:
+
+```
+make clean
+make
+```
+
+You may also want to create a batch file to just clean your project directory. Create a batch script called 0clean.bat with the following line in it:
+
+```
+make clean
+```
+
+You can now run those batch files directly from File Explorer rather than opening a command prompt. 
+
+Note: I have placed a 0 at the beginning of both file names because I like to keep these files at the top of the directory structure as they are easier to find. Of course, you may choose to call them whatever you want (provided, of course, that they end with a .bat extension).
 
 <!-- Do Makefiles need TABS or can they use spaces? -->
 
