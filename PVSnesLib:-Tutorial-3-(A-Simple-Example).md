@@ -22,29 +22,30 @@ This file is written in assembly language. It loads resources into memory and as
 
 Most of the snes-examples use `data.asm` as the file name. However, you can use any file name as long as it has a .asm extension. When you run the make command, it actually looks through your project and compiles all .c and all .asm files together regardless of their file name. This means that if you have a larger project, you may want to use multiple .asm files in order to make it easier for you to keep track of things in your project. This is known as modularization. You may also want one .asm file for graphics and another .asm file for audio. The choice is yours.
 
+In the data.asm file, our code looks like this:
 
+```
+.include "hdr.asm"
 
-`.include "hdr.asm"`
+.section ".rodata1" superfree
 
-`.section ".rodata1" superfree`
+patterns:
+.incbin "pvsneslib.pic"
+patterns_end:
 
-`patterns:`
-`.incbin "pvsneslib.pic"`
-`patterns_end:`
+.ends
 
-`.ends`
+.section ".rodata2" superfree
+map:
+.incbin "pvsneslib.map"
+map_end:
 
-`.section ".rodata2" superfree`
-`map:`
-`.incbin "pvsneslib.map"`
-`map_end:`
+palette:
+.incbin "pvsneslib.pal"
+palette_end:
 
-`palette:`
-`.incbin "pvsneslib.pal"`
-`palette_end:`
-
-`.ends`
-
+.ends
+```
 
 
 <!--
