@@ -133,7 +133,8 @@ The final step of our Makefile is the prerequisite that says `$(ROMNAME).sfc`. O
 
 So, to reiterate everything above, when we run the `make` command the following takes place:
 
-1. Based on rules in snes_rules, the pvsneslib.bmp is converted to a pvseslib.pic file
+1. Based on rules in snes_rules, the pvsneslib.bmp is converted to a pvseslib.pic file using gfx2snes
+1. Based on other parameters also supplied to gfx2snes, pvsneslib.map and pvsneslib.pal files are also created
 1. Based on rules in snes_rules, all c and asm files are compiled and linked to give us the resulting Mode1.sfc file
 1. Base on rules in snes_rules, a Mode1.sym file is also created
 
