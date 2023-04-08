@@ -221,7 +221,7 @@ In our main function, we initialize the SNES console with `consoleInit()`.
 
 The function `bgInitTileSet()` loads both the palette into CGRAM and our tileset into VRAM. In this case, the tiles are getting stored into location 0x4000 of VRAM.
 
-The function `bgInitMapSet()` loads our map into VRAM. The `map` is the just another way of saying the arrangement of tiles that get displayed to the screen.
+The function `bgInitMapSet()` loads our map into VRAM. The `map` is the just another way of saying the arrangement of tiles that get displayed to the screen. In this example, we are specifying that we want our map data to be stored in VRAM at location 0x0000.
 
 The `while(1)` is our `game loop`. This will keep looping forever.
 
