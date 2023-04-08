@@ -176,7 +176,7 @@ Note: I have placed a 0 at the beginning of both file names because I like to ke
 
 ## A look at the C file
 
-The Mode1.c file looks like this:
+Finally, we'll look at the contents of the Mode1.c file. Your project can be made up of multiple .c and .asm files. However, the starting point for your project is always the `main` function. As this is a small program, you will notice that other than our include and variables, everything is contained within the main function.
 
 ```
 #include <snes.h>
