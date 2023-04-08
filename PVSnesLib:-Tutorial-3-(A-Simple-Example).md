@@ -212,6 +212,32 @@ int main(void)
 }
 ```
 
+If we look at the above code the snes.h header function is included. snes.h is the header file that links to all the functions of the PVSnesLib library. This file is located in `pvsneslib\include` and you can check the `pvsneslib\include\snes` directory to see all the header files that get included in this main header file. The header files reference the assembly language files located in the `pvsneslib\source` directory. You can browse the contents of these files to get a better idea of what functions are available and what they do. Of course, the online [PVSnesLib documentation](https://alekmaul.github.io/pvsneslib/) describes most of these functions as well.
+
+
+The next three lines reference external variables that are defined in the data.asm file as labels. Remember, these variables just contain the byte address of the label's location in memory. In this case, they mark the beginning and ending points of each of our resources.
+
+In our main function, we initialize the SNES console with `consoleInit()`.
+
+The function `bgInitTileSet()` loads both the palette into CGRAM and our tileset into VRAM. In this case, the tiles are getting stored into location 0x4000 of VRAM.
+
+The function `bgInitMapSet()` loads our map into VRAM. The `map` is the just another way of saying the arrangement of tiles that get displayed to the screen.
+
+The `while(1)` is our `game loop`. This will keep looping forever.
+
+### The VBlank
+
+Whenever we want to make changes to the VRAM (typically for a map change), we need to wait for a VBlank to occur. This is because the copying of data to VRAM can only happen during a VBlank. The screen is constantly being drawn pixel by pixel, row by row. Once it reaches the last pixel on the screen, it pauses briefly from drawing to the screen. This pause is called he VBlank. During this time you can update the screen by loading new data into the VRAM. 
+
+Therefore, just before loading data into the VRAM, we use the `WaitForVBlank()` function. When this function is encountered, it pauses the current code execution until a VBlank occurs. Once a VBlank begins, the code execution continues. If there are any copies to VRAM during this time, the screen will get updated.
+
+Please note that a VBlank is only a very quick moment. Therefore, only a portion of the screen can be updated during each VBlank. 
+
+With all that said, this is only a very simple program. We are just displaying a static image. And therefore, we are not making any updates to the screen during VBlank.
+
+
+
+
 <!-- Do Makefiles need TABS or can they use spaces? -->
 
 <!--
