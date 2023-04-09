@@ -119,13 +119,13 @@ and
 	$(GFXCONV) -pr -pc16 -n -gs8 -pe0 -fbmp -m $<
 ```
 
-This is going to go through our Makefile, look for any .pic prerequisites, reference the related .bmp file, and run the following command:
+This `%.pic` target handles any .pic prerequisites in our Makefile. The `%` is a wildcard symbol. Therefore, this target will be used for each .pic prerequisite specified in the Makefile. In this case, the only `.pic` prerequisite we have in our Makefile is `pvsneslib.pic`. It will, therefore, locate the target %.pic, reference our pvsneslib.bmp file, and run the following command:
 
 `gfx2snes -pr -pc16 -n -gs8 -pe0 -fbmp -m pvsneslib.bmp`
 
-Note: the `$<` is a reference to the first prerequisite. In this case we only have one prerequisite listed after the colon which is %.bmp. In this case, and based on what is specified in our Makefile, `$<` becomes `pvsneslib.bmp`. 
+Note: the `$<` is a reference to the first prerequisite. In this case we only have one prerequisite listed after the colon which is %.bmp. In this case, and based on what is specified in our Makefile, `$<` becomes `pvsneslib.bmp`. This command generates a both a .pic file and a .map file. We also could have chosen to run this command at the command prompt, and the exact same files would have been generated. Of course, unless we are just testing things out, we generally want to automate commands in our Makefile, rather than running them directly at the command prompt.
 
-This is a very simple example that only makes use of a single bmp image. If, instead, you wanted to do more complex things with your graphics conversion, such as working with multiple graphics or tilesets, or using a .png image, you will probably want to call gfx2snes yourself with your own parameters specified.
+This is a very simple example that only makes use of a single bmp image. If, instead, you wanted to do more complex things with your graphics conversion, such as working with multiple graphics or tilesets, or using a .png image, you will probably want to call gfx2snes directly in your Makefile with your own parameters specified.
 
 The final step of our Makefile is the prerequisite that says `$(ROMNAME).sfc`. Or, in our case `Mode1.sfc`. This again makes use of the `snes_rules` file. In our `snes_rules` file is a line `%.sfc: $(OFILES)`. This section of code creates both a .sym file and a .sfc file. If you look at this block of code you will also notice a `$@` which indicates the name of our target. In this case `Mode1.sfc`.
 
